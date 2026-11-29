@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from '@vercel/analytics/react';
 import "./globals.css";
@@ -16,6 +16,15 @@ const geistMono = Geist_Mono({
 const description =
   "Automatizo las tareas repetitivas de tu negocio con IA: atención por WhatsApp, turnos, presupuestos y reportes. Escribime y lo charlamos.";
 
+// viewport-fit=cover: el fondo ocupa también el notch y la barra de navegación
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#020617",
+  colorScheme: "dark",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://propuesta.datitatech.com"),
   title: "Maxi · Datita — IA para tu negocio",
@@ -29,6 +38,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: "/retratomonocromo.png", width: 1092, height: 1441, alt: "Maxi de Datita" }],
   },
+  appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Datita" },
   keywords: "inteligencia artificial, IA, automatización, transformación digital, DatitaTech, Maxi Chamas",
   icons: {
     icon: '/Logofavicom.png',

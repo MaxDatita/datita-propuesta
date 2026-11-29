@@ -9,7 +9,13 @@ const secondary =
 
 export default function ContactCard() {
   return (
-    <section className="relative flex min-h-[100svh] flex-col items-center justify-center px-6 py-10">
+    <section
+      className="relative flex min-h-[100svh] flex-col items-center justify-center px-6"
+      style={{
+        paddingTop: 'max(2.5rem, calc(env(safe-area-inset-top) + 1rem))',
+        paddingBottom: 'max(2.5rem, calc(env(safe-area-inset-bottom) + 1rem))',
+      }}
+    >
       <div className="w-full max-w-sm text-center">
         <Image src="/logoHero.webp" alt="Datita" width={683} height={384} priority className="mx-auto mb-4 h-20 w-auto sm:h-24" />
 
