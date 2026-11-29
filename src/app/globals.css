@@ -39,3 +39,16 @@ body {
 .font-serif {
   font-family: 'Crimson Text', 'Libre Baskerville', 'Playfair Display', Georgia, serif;
 }
+
+/* Retrato flotante (tarjeta) */
+@keyframes portraitFloat {
+  0%, 100% { transform: translateY(0) rotate(-2.5deg); }
+  50% { transform: translateY(-14px) rotate(2deg); }
+}
+.portrait-float {
+  animation: portraitFloat 5s ease-in-out infinite;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait-float { animation: none; transform: rotate(-2deg); }
+}

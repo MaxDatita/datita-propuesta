@@ -13,9 +13,22 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const description =
+  "Automatizo las tareas repetitivas de tu negocio con IA: atención por WhatsApp, turnos, presupuestos y reportes. Escribime y lo charlamos.";
+
 export const metadata: Metadata = {
-  title: "DatitaTech - Transforma tu negocio con Inteligencia Artificial",
-  description: "Descubrí cómo la IA puede reducir costos, ahorrar tiempo y abrir nuevas oportunidades para tu empresa. Implementamos soluciones de automatización e inteligencia artificial.",
+  metadataBase: new URL("https://propuesta.datitatech.com"),
+  title: "Maxi · Datita — IA para tu negocio",
+  description,
+  openGraph: {
+    title: "Maxi · Datita — IA para tu negocio",
+    description,
+    url: "/",
+    siteName: "Datita",
+    locale: "es_AR",
+    type: "website",
+    images: [{ url: "/retratomonocromo.png", width: 1092, height: 1441, alt: "Maxi de Datita" }],
+  },
   keywords: "inteligencia artificial, IA, automatización, transformación digital, DatitaTech, Maxi Chamas",
   icons: {
     icon: '/Logofavicom.png',
@@ -30,7 +43,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="es">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
