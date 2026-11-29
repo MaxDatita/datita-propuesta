@@ -21,13 +21,14 @@
 
 html,
 body {
+  background-color: #020617; /* slate-950: se ve detrás del notch, la barra y el rebote del scroll */
+  color-scheme: dark;
   overflow-wrap: normal;
   word-break: normal;
   hyphens: none;
 }
 
 body {
-  background: var(--background);
   color: var(--foreground);
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
